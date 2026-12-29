@@ -1,0 +1,17 @@
+{
+    "total_products": 20000,
+    "average_price": 25108.56,
+    "average_rating": 3.0,
+    "total_sales": 9947762,
+    "total_stock": 4996384,
+    "price_statistics": {
+        "count": 20000.0,
+        "mean": 25108.56,
+        "std": 14045.35,
+        "min": 101.02,
+        "25%": 13408.26,
+        "50%": 25164.89,
+        "75%": 36911.88,
+        "max": 49998.7
+    }
+}
